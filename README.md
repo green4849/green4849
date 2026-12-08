@@ -26,7 +26,6 @@
 </p>
 
 <p align="center">
-  <a href="https://green4849.github.io/CV_v3/">CV website</a> · <a href="https://green4849.github.io/CV_v3/assets/Park_So_Yeong_CV_EN.pdf">CV (PDF)</a>
 </p>
 
 <br/>
