@@ -110,6 +110,18 @@ Full publication list → [CV website](https://green4849.github.io/CV_v3/#public
 
 ---
 
+## 🌱 GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+    <img src="profile-3d-contrib/profile-green-animate.svg" alt="GitHub contribution calendar in 3D" width="100%" />
+  </picture>
+</p>
+
+---
+
 ## 🛠 Tech Stack
 
 <p>
